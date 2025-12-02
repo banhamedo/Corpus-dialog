@@ -1,0 +1,155 @@
+# category|question|answer
+
+technical|What is polymorphism in OOP?|Polymorphism is the ability of an object to take many forms in OOP.
+technical|Explain the difference between list and tuple.|A list is mutable while a tuple is immutable.
+technical|What is inheritance in OOP?|Inheritance allows a class to inherit properties and methods from another class.
+technical|What is encapsulation in OOP?|Encapsulation is the practice of restricting access to certain components of an object.
+technical|Explain the concept of abstraction.|Abstraction hides complex implementation details and shows only the functionality.
+technical|What is a REST API?|A REST API allows communication between client and server using HTTP requests.
+technical|Explain the difference between SQL and NoSQL databases.|SQL databases are relational, NoSQL are non-relational and schema-less.
+technical|What is multithreading?|Multithreading allows concurrent execution of multiple threads within a process.
+technical|What is a design pattern?|A design pattern is a reusable solution to a common software design problem.
+technical|What is the difference between a stack and a queue?|A stack is LIFO, while a queue is FIFO.
+technical|What is a database index?|An index is a data structure that improves the speed of data retrieval operations.
+technical|What is a foreign key in SQL?|A foreign key is a column that creates a link between two tables.
+technical|What is a deadlock in multithreading?|A deadlock occurs when two or more threads are waiting for each other to release resources.
+technical|What is exception handling in Python?|Exception handling manages errors and exceptions gracefully without crashing the program.
+technical|What is a lambda function in Python?|A lambda function is a small anonymous function defined with the lambda keyword.
+technical|What is the difference between shallow and deep copy?|Shallow copy copies only the references, deep copy copies the actual objects.
+technical|What is an abstract class?|An abstract class is a class that cannot be instantiated and often contains abstract methods.
+technical|What is the difference between process and thread?|A process is an independent program execution, a thread is a unit of a process.
+technical|What is garbage collection?|Garbage collection automatically frees memory used by objects that are no longer referenced.
+technical|What is Big O notation?|Big O notation describes the performance or complexity of an algorithm.
+technical|Explain the difference between HTTP and HTTPS.|HTTPS is HTTP with encryption using SSL/TLS for secure communication.
+technical|What is a hash table?|A hash table is a data structure that maps keys to values for efficient lookup.
+technical|What is recursion?|Recursion is a function calling itself until a base condition is met.
+technical|What is a deadlock?|Deadlock occurs when two processes wait indefinitely for each other's resources.
+technical|Explain client-server architecture.|It is a network design where clients request services from a central server.
+technical|What is the difference between GET and POST methods?|GET retrieves data, POST sends data to the server.
+technical|What is a thread pool?|A thread pool manages a number of reusable threads for executing tasks concurrently.
+technical|What is continuous integration?|Continuous integration is the practice of frequently merging code to detect errors early.
+technical|What is version control?|Version control is the management of changes to source code over time.
+technical|What is a virtual machine?|A virtual machine emulates a computer system and runs an OS virtually.
+technical|Explain the concept of containerization.|Containerization packages an application and its dependencies together for portability.
+technical|What is dependency injection?|Dependency injection is a design pattern that provides dependencies rather than hard-coding them.
+technical|What is a microservice?|Microservice is an architectural style where applications are built as small, independent services.
+technical|What is a deadlock detection algorithm?|An algorithm that identifies deadlocks and may take action to resolve them.
+technical|What is a semaphore in programming?|A semaphore is a signaling mechanism to control access to resources in concurrent programming.
+technical|What is the difference between synchronous and asynchronous execution?|Synchronous waits for tasks to complete, asynchronous runs tasks concurrently.
+technical|What is a callback function?|A callback is a function passed as an argument to another function to be executed later.
+technical|What is an ORM?|ORM (Object-Relational Mapping) allows interacting with a database using objects instead of SQL.
+technical|What is a race condition?|A race condition occurs when multiple threads access shared data simultaneously causing unexpected results.
+technical|What is normalization in databases?|Normalization organizes data to reduce redundancy and improve integrity.
+technical|What is a primary key?|A primary key uniquely identifies each record in a database table.
+technical|What is indexing in databases?|Indexing improves query performance by allowing fast lookups.
+technical|Explain the concept of caching.|Caching stores data temporarily to reduce access time for repeated requests.
+technical|What is an API endpoint?|An API endpoint is a URL where clients send requests to access server resources.
+technical|What is load balancing?|Load balancing distributes network or application traffic across multiple servers.
+technical|What is a service-oriented architecture (SOA)?|SOA is a design pattern where services communicate over a network to perform tasks.
+technical|What is a queue in programming?|A queue is a data structure following FIFO (first in, first out) order.
+technical|What is agile methodology?|Agile methodology is an iterative approach to software development with frequent feedback.
+technical|What is test-driven development (TDD)?|TDD is writing tests before writing the code to ensure correctness.
+technical|What is a webhook?|A webhook is a method for apps to send real-time data to other applications.
+technical|What is container orchestration?|Managing and automating deployment, scaling, and operation of containers.
+technical|What is the difference between compiled and interpreted languages?|Compiled languages are transformed to machine code before running, interpreted languages run line by line.
+technical|What is a virtual environment in Python?|A virtual environment isolates Python packages for a project.
+
+hr|Tell me about yourself.|I am a data scientist with experience in machine learning projects and data analysis.
+hr|Why do you want to work in this company?|I admire your company's culture and innovation, and I want to contribute.
+hr|What are your strengths?|I am analytical, detail-oriented, and able to learn new technologies quickly.
+hr|What are your weaknesses?|I sometimes focus too much on details, but I work on improving time management.
+hr|Where do you see yourself in 5 years?|I see myself growing in this role and contributing to major projects.
+hr|Why should we hire you?|I have the skills, experience, and motivation to excel in this position.
+hr|Describe a time you failed.|I failed a project deadline once, but I learned to communicate earlier and plan better.
+hr|How do you handle stress?|I prioritize tasks and stay organized to manage stress effectively.
+hr|What motivates you at work?|Challenging projects and opportunities to learn new skills keep me motivated.
+hr|Why are you leaving your current job?|I am seeking new challenges and growth opportunities.
+hr|How do you handle criticism?|I take criticism constructively and work to improve based on feedback.
+hr|Tell me about a successful project you managed.|I led a data analysis project that improved decision-making efficiency.
+hr|Describe your work ethic.|I am committed, reliable, and always deliver on my promises.
+hr|How do you prioritize work?|I focus on high-impact tasks first and use task management tools.
+hr|What kind of work environment do you prefer?|I work best in collaborative and innovative environments.
+hr|Why did you choose this career path?|I enjoy solving problems with data and creating impactful solutions.
+hr|What is your ideal job?|A role where I can learn, contribute, and grow professionally.
+hr|How do you stay motivated during repetitive tasks?|I focus on long-term goals and find ways to optimize tasks.
+hr|How do you deal with tight deadlines?|I plan carefully and communicate effectively to meet deadlines.
+hr|Describe your communication skills.|I communicate clearly, listen actively, and adapt to the audience.
+hr|What is your leadership style?|I lead by example, motivate the team, and encourage collaboration.
+hr|Have you ever disagreed with a manager?|I discuss differences respectfully and focus on solutions.
+hr|How do you handle workplace conflict?|I address conflicts promptly and work toward compromise.
+hr|What is your greatest achievement?|Successfully implementing a project that improved company efficiency.
+hr|How do you keep up with industry trends?|I read articles, take courses, and attend conferences regularly.
+hr|Describe a time you worked in a team.|I collaborated with colleagues on a challenging project to deliver results.
+hr|How do you manage multiple projects?|I prioritize, delegate tasks, and track progress with tools.
+hr|Have you ever led a team?|Yes, I guided a team to complete a project under tight deadlines.
+hr|What motivates you to perform well?|Challenges, learning opportunities, and recognition motivate me.
+hr|How do you handle failure?|I analyze what went wrong, learn from it, and improve next time.
+hr|Tell me about a time you had to learn something new quickly.|I learned a new programming language to complete a project on time.
+hr|How do you handle ambiguity?|I break down the problem and make informed decisions step by step.
+hr|What is your management style?|Collaborative, goal-oriented, and adaptive to team needs.
+hr|How do you deal with difficult colleagues?|I focus on communication, empathy, and finding common ground.
+hr|Have you ever made a mistake at work?|Yes, I corrected it immediately and implemented safeguards.
+hr|How do you handle repetitive tasks?|I look for ways to automate or streamline them.
+hr|What makes you a good fit for this role?|My skills, experience, and adaptability align perfectly with the role.
+hr|Why did you leave your last job?|I sought new challenges and growth opportunities.
+hr|How do you handle confidential information?|I follow company protocols and ensure data security.
+hr|Describe a time you went above and beyond.|I voluntarily took extra responsibilities to ensure project success.
+hr|How do you motivate your team?|I set clear goals, provide support, and recognize achievements.
+hr|What is your approach to problem-solving?|Analyze data, identify options, and implement effective solutions.
+hr|How do you handle tight deadlines?|Plan carefully, prioritize tasks, and communicate progress.
+hr|What do you consider your biggest professional accomplishment?|Leading a project that significantly improved efficiency.
+hr|How do you handle competing priorities?|I assess urgency and importance, then schedule tasks accordingly.
+hr|Describe a situation where you showed initiative.|I suggested a new workflow that improved team productivity.
+hr|How do you ensure quality in your work?|I review my work carefully and seek feedback for continuous improvement.
+hr|How do you handle workplace stress?|I stay organized, take breaks, and focus on solutions.
+hr|What is your approach to learning new skills?|I set goals, practice consistently, and seek feedback.
+
+behavioral|Describe a time you faced a challenge at work.|I faced a project delay and reorganized the team tasks to meet the deadline.
+behavioral|How do you handle conflicts in a team?|I communicate openly and try to find a compromise that satisfies everyone.
+behavioral|Give an example of leadership.|I led a team project that delivered results ahead of schedule.
+behavioral|Tell me about a mistake you made and how you fixed it.|I mismanaged resources once, then implemented better planning and tracking.
+behavioral|Describe a time you went above and beyond.|I took extra responsibilities to help the team meet a tight deadline.
+behavioral|How do you prioritize tasks?|I evaluate urgency and importance, then make a clear action plan.
+behavioral|Tell me about a time you failed to meet a goal.|I missed a target initially but adjusted my approach and succeeded later.
+behavioral|Give an example of problem-solving.|I identified bottlenecks in a process and introduced automation to improve efficiency.
+behavioral|Describe a time you adapted to change.|I learned a new technology quickly to adapt to a project requirement.
+behavioral|Give an example of teamwork.|I collaborated with multiple departments to successfully launch a product.
+behavioral|Describe a time you handled pressure.|I managed multiple tasks efficiently under a tight deadline.
+behavioral|Tell me about a time you resolved a conflict.|I mediated between team members to reach a solution.
+behavioral|Give an example of effective communication.|I presented complex data to non-technical stakeholders clearly.
+behavioral|Describe a time you showed initiative.|I proposed a new workflow that improved team efficiency.
+behavioral|Tell me about a time you demonstrated creativity.|I developed a novel solution to automate a repetitive task.
+behavioral|Describe a time you motivated others.|I encouraged colleagues to achieve challenging project milestones.
+behavioral|Give an example of handling a difficult customer.|I listened actively and provided a solution that satisfied the client.
+behavioral|Describe a time you learned from failure.|I implemented new processes after a failed project to prevent recurrence.
+behavioral|Tell me about a time you managed a project.|I planned, delegated, and executed a project to meet all objectives.
+behavioral|Give an example of time management.|I scheduled tasks effectively to meet all deadlines.
+behavioral|Describe a time you resolved a problem creatively.|I automated a manual report process saving hours of work.
+behavioral|Tell me about a time you influenced others.|I convinced team members to adopt a new tool that improved efficiency.
+behavioral|Give an example of teamwork under pressure.|We collaborated effectively to deliver a last-minute client request.
+behavioral|Describe a time you took responsibility.|I owned a project end-to-end and ensured successful completion.
+behavioral|Tell me about a time you dealt with ambiguity.|I broke down uncertain requirements into clear actionable steps.
+behavioral|Give an example of decision-making.|I analyzed data and made an informed decision that benefited the project.
+behavioral|Describe a time you demonstrated adaptability.|I quickly learned a new system to keep the project on track.
+behavioral|Tell me about a time you showed leadership skills.|I guided a cross-functional team to deliver a project successfully.
+behavioral|Give an example of conflict resolution.|I facilitated a discussion that resolved tension between team members.
+behavioral|Describe a time you improved a process.|I implemented a workflow that reduced errors and improved efficiency.
+behavioral|Tell me about a time you exceeded expectations.|I delivered a project ahead of schedule with better quality.
+behavioral|Give an example of handling multiple tasks.|I prioritized effectively and completed all tasks on time.
+behavioral|Describe a time you learned a new skill quickly.|I mastered a new software to meet a client deadline.
+behavioral|Tell me about a time you dealt with failure.|I analyzed what went wrong and applied lessons to future projects.
+behavioral|Give an example of mentoring someone.|I coached a junior team member to improve their coding skills.
+behavioral|Describe a time you took initiative.|I identified a gap in reporting and created an automated solution.
+behavioral|Tell me about a time you handled a challenging project.|I coordinated with multiple teams to deliver successfully.
+behavioral|Give an example of collaboration.|I worked with other departments to launch a product.
+behavioral|Describe a time you used creativity.|I developed a unique approach to reduce manual work.
+behavioral|Tell me about a time you managed conflict.|I mediated disputes and restored team harmony.
+behavioral|Give an example of problem-solving under pressure.|I fixed a critical bug before a major release.
+behavioral|Describe a time you adapted to a difficult situation.|I adjusted priorities to meet unexpected changes.
+behavioral|Tell me about a time you demonstrated accountability.|I took full ownership of a project outcome.
+behavioral|Give an example of innovation.|I proposed a new tool that streamlined the workflow.
+behavioral|Describe a time you achieved a goal.|I completed a challenging project on time and within budget.
+behavioral|Tell me about a time you made a tough decision.|I chose the best course of action after evaluating risks.
+behavioral|Give an example of teamwork success.|Our team exceeded targets through collaboration.
+behavioral|Describe a time you overcame a challenge.|I solved a technical problem that blocked project progress.
+behavioral|Tell me about a time you demonstrated resilience.|I bounced back from a failed deployment and fixed the issues.
